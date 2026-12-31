@@ -12,7 +12,7 @@ The task asks whether the next portfolio return will be positive. My forward mod
 | How much did timing and membership matter? | Rigel, revised rolling windows and other changes | 91.95% |
 | What if newly listed companies lack accounts? | Lepus, revised coverage, weights and membership | 91.97% |
 
-The organizer reports its [benchmark](https://challengedata.ens.fr/challenges/167). The other scores are my public results, rounded for display. I recorded **3rd of 2,142** at the Rigel checkpoint. That observation belongs to Rigel. I do not have a corresponding rank for Lepus or a final private result.
+The organizer reports its [benchmark](https://challengedata.ens.fr/challenges/167). The other scores are my public results, rounded for display. I recorded **3rd of 2,142** at the Rigel checkpoint. That observation belongs to Rigel.
 
 ## Run a controlled experiment in under a minute
 
