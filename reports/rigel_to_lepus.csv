@@ -1,0 +1,4 @@
+cohort,rows,days,old_hits,hits,changes,net
+archive,11606,59,10030,10025,29,-5
+dev,17650,127,16078,16089,115,11
+eval,32570,223,29673,29707,148,34

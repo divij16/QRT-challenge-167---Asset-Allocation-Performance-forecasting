@@ -1,0 +1,13 @@
+cohort,model,rows,hits,net_vs_sirius
+archive,Sirius,11606,9804,0
+archive,Deneb,11606,9812,8
+archive,Orion,11606,9829,25
+archive,Lyra,11606,9850,46
+archive,Cygnus,11606,9896,92
+archive,Without Orion,11606,9873,69
+recent,Sirius,32570,28695,0
+recent,Deneb,32570,28702,7
+recent,Orion,32570,28748,53
+recent,Lyra,32570,28819,124
+recent,Cygnus,32570,28902,207
+recent,Without Orion,32570,28839,144
